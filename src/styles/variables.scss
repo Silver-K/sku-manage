@@ -1,0 +1,47 @@
+:root {
+  --rv-primary: #4f82ff;
+  --rv-primary-hover: #3299e6;
+  --rv-primary-focus: #4f82ff;
+  --rv-success: #10a921;
+  --rv-success-hover: #10b981;
+  --rv-success-focus: #10a921;
+  /* 用于提示/注意的黄色 */
+  --rv-note: #f59e0b;
+  --rv-warning: #ef4444;
+  --rv-warning-hover: #b12f44;
+  --rv-warning-focus: #ef4444;
+  --rv-focus: #ff7a59;
+  --rv-text-title: #0f172a;
+  --rv-text-content: #334155;
+  --rv-text-assitant: #647488;
+  --rv-text-inverse: #fffffe;
+  --rv-text-inverse2: #3c3d3b;
+  --rv-line: #e2e8f0;
+  --rv-line-hover: #3299e6;
+  --rv-line-focus: #4f82ff;
+  --rv-bg-light-gray: #f8fafc;
+  --rv-bg-card: #fff;
+
+  --rv-radius-card: 12px;
+  --rv-radius-input: 6px;
+  --rv-radius-badge: 6px;
+
+  --rv-shadow-lighter: 0 4px 12px 8px rgba(15,23,42,0.06);
+  --rv-shadow-light: 0 4px 12px 8px rgba(15,23,42,0.16);
+
+  --rv-gap-1: 8px;
+  --rv-gap-2: 12px;
+  --rv-gap-3: 16px;
+  --rv-gap-4: 24px;
+  --rv-gap-5: 32px;
+
+  --rv-font1: 12px;
+  --rv-font2: 18px;
+  --rv-font3: 22px;
+  --rv-font4: 32px;
+
+  --rv-lheight1: 16px;
+  --rv-lheight2: 26px;
+  --rv-lheight3: 32px;
+  --rv-lheight4: 48px;
+}

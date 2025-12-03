@@ -1,0 +1,104 @@
+[
+  {
+    "id": "dad674e8-9c30-4f3d-92f8-8f6558e52844",
+    "name": "雅思兰黛",
+    "expiryDate": "2026-08-07",
+    "usedUpDate": "2025-11-23",
+    "openValidDays": 30,
+    "totalPortions": 125,
+    "portionUnit": "ml",
+    "price": 500,
+    "createdAt": "2025-11-06",
+    "updatedAt": "2025-11-23",
+    "imageId": "d090b119-294a-4b57-bce6-8c25cf6970dc",
+    "tags": [
+      "护肤"
+    ],
+    "gifts": [
+      {
+        "imageId": "4da1fe44-5e54-4a2f-a43b-662804486ce4",
+        "expiryDate": "2025-11-28",
+        "firstUseDate": "2025-11-06",
+        "openValidDays": 7,
+        "portions": 15
+      },
+      {
+        "imageId": "77891981-a5bd-47bf-b0f2-b52961c236f4",
+        "expiryDate": "2025-11-28",
+        "usedUpDate": "2025-11-23",
+        "openValidDays": 7,
+        "portions": 15
+      }
+    ]
+  },
+  {
+    "id": "df939e1c-70eb-47b2-ac53-01756af00ebc",
+    "name": "鸡公煲",
+    "expiryDate": "2025-12-30",
+    "totalPortions": 13,
+    "portionUnit": "ml",
+    "price": 456,
+    "createdAt": "2025-10-31",
+    "imageId": "37de9eff-6e82-414e-beac-191dabae45a6",
+    "tags": [
+      "食物"
+    ],
+    "remark": "bd"
+  },
+  {
+    "id": "9fe50ac1-c28e-4045-b343-ecdd0826457c",
+    "name": "鸡公煲",
+    "firstUseDate": "2025-10-23",
+    "openValidDays": 15,
+    "price": 0,
+    "createdAt": "2025-10-31",
+    "imageId": "abc0e5de-a067-4086-a746-ea33be7c3b5d",
+    "tags": [
+      "食物"
+    ],
+    "showInList": true
+  },
+  {
+    "id": "87bf4bb6-ad0d-4032-b3f8-e4a242ef3603",
+    "name": "鸡公煲",
+    "expiryDate": "2025-11-14",
+    "firstUseDate": "2025-10-23",
+    "usedUpDate": "2025-10-29",
+    "openValidDays": 7,
+    "price": 0,
+    "createdAt": "2025-10-30",
+    "updatedAt": "2025-10-31",
+    "imageId": "735ed72f-bc29-47fd-ab49-6aa30adc1c79",
+    "tags": [
+      "食物"
+    ]
+  },
+  {
+    "id": "756d886f-949e-4231-afb2-a1efb4f5e4af",
+    "name": "玉米",
+    "totalPortions": 300,
+    "portionUnit": "g",
+    "price": 15,
+    "createdAt": "2025-10-31",
+    "imageId": "a6671752-5d54-4499-affc-3f1bc0a57358",
+    "tags": [
+      "食物",
+      "碳水"
+    ],
+    "remark": "碳水"
+  },
+  {
+    "id": "0ec7ba74-8ca4-440a-9f25-f3422b12bc39",
+    "name": "鸡公煲",
+    "kind": "full",
+    "totalPortions": 500,
+    "portionUnit": "g",
+    "price": 18,
+    "createdAt": "2025-10-30",
+    "imageId": "f296120b-4ceb-4d5a-9f8a-ad29933c6f87",
+    "tags": [
+      "食物"
+    ],
+    "remark": "酱香"
+  }
+]

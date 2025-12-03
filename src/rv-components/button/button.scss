@@ -1,0 +1,95 @@
+.rv-button {
+  --btn-radius: var(--rv-radius-badge);
+}
+.rv-button {
+  color: var(--rv-primary);
+  background-color: transparent;
+  border-color: var(--rv-primary);
+  outline: none;
+  border-radius: var(--btn-radius);
+  padding: 2px 22px;
+  transition: all ease 0.3s;
+
+  font-size: var(--rv-font2);
+  line-height: var(--rv-lheight2);
+  cursor: pointer;
+
+  &:not(.is-disabled) {
+    &:hover {
+      background-color: var(--rv-primary-hover);
+      border-color: var(--rv-primary-hover);
+      color: var(--rv-text-inverse);
+    }
+    &:focus {
+      background-color: var(--rv-primary-focus);
+      border-color: var(--rv-primary-focus);
+      color: var(--rv-text-inverse);
+    }
+  }
+
+  &.is-disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  &.is-round {
+    --btn-radius: 100px;
+  }
+
+  &.is-square {
+    --btn-radius: 0;
+  }
+
+  &.is-normal {
+    --btn-radius: var(--rv-radius-input);
+  }
+}
+.rv-button--primary {
+  color: var(--rv-text-inverse);
+  background-color: var(--rv-primary);
+  border-color: var(--rv-primary);
+  color: var(--rv-text-inverse);
+  &:not(.is-disabled) {
+    &:hover {
+      background-color: var(--rv-primary-hover);
+      border-color: var(--rv-primary-hover);
+    }
+    &:focus {
+      background-color: var(--rv-primary-focus);
+      border-color: var(--rv-primary-focus);
+    }
+  }
+}
+.rv-button--success {
+  color: var(--rv-text-inverse);
+  background-color: var(--rv-success);
+  border-color: var(--rv-success);
+  color: var(--rv-text-inverse);
+  &:not(.is-disabled) {
+    &:hover {
+      background-color: var(--rv-success-hover);
+      border-color: var(--rv-success-hover);
+    }
+    &:focus {
+      background-color: var(--rv-success-focus);
+      border-color: var(--rv-success-focus);
+    }
+  }
+}
+.rv-button--warning {
+  color: var(--rv-text-inverse);
+  background-color: var(--rv-warning);
+  border-color: var(--rv-warning);
+  color: var(--rv-text-inverse);
+  &:not(.is-disabled) {
+    &:hover {
+      background-color: var(--rv-warning-hover);
+      border-color: var(--rv-warning-hover);
+    }
+    &:focus {
+      background-color: var(--rv-warning-focus);
+      border-color: var(--rv-warning-focus);
+    }
+  }
+}

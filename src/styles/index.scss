@@ -1,0 +1,55 @@
+@use './variables.scss' as Vars;
+@use './font.scss' as Font;
+@use './transition.scss' as Transition;
+
+html,
+body {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-style: normal;
+  margin: 0;
+  padding: 0;
+  height: 100%; /* 让根元素撑满，为子级 100% 高度提供基础 */
+}
+
+#app { height: 100%; }
+
+button, 
+a {
+  font-family: inherit;
+}
+
+input {
+  outline: none;
+  border: 1px solid var(--rv-line);
+  padding: 8px;
+  border-radius: var(--rv-radius-input);
+
+  &:hover {
+    border-color: var(--rv-line-hover);
+  }
+  &:focus {
+    border-color: var(--rv-line-focus);
+  }
+}
+
+textarea {
+  outline: none;
+  border: 1px solid var(--rv-line);
+  padding: 8px;
+  border-radius: var(--rv-radius-input);
+  font-family: var(--font-family);
+
+  &:hover {
+    border-color: var(--rv-line-hover);
+  }
+  &:focus {
+    border-color: var(--rv-line-focus);
+  }
+  &::-webkit-input-placeholder {
+    font-family: var(--font-family);
+    color: var(--rv-text-assitant);
+    opacity: 0.6;
+    font-weight: 400;
+  }
+}
